@@ -17,6 +17,9 @@
   <a href="https://github.com/serac-labs/serac/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue?style=for-the-badge" /></a>
 </p>
 
+> [!IMPORTANT]
+> **Serac is no longer actively developed.** As of December 2026 we have stopped working on Serac and shut down the hosted platform (dashboard.serac.build). This repository stays open source under the Apache 2.0 license, permanently: you can keep using the MCP server and the skills, fork them and build on them. Thank you to everyone who used, starred and contributed to Serac.
+
 Two packages, and nothing else:
 
 | Package                                                 | What it is                                                                                                            |
